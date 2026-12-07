@@ -8,7 +8,7 @@ var findMaxConsecutiveOnes = function(nums) {
         } else {
             count = 0;
         }
-        ans = Math.max(ans, count);
+       ans = Math.max(count, ans)
     }
 
     return ans;
