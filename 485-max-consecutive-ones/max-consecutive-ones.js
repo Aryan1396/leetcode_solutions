@@ -5,10 +5,11 @@ var findMaxConsecutiveOnes = function(nums) {
     for(let num of nums){
         if(num === 1){
             count++;
+            ans = Math.max(count, ans)
         } else {
             count = 0;
         }
-       ans = Math.max(count, ans)
+
     }
 
     return ans;
