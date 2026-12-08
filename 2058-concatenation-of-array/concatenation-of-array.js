@@ -4,8 +4,8 @@
  */
 var getConcatenation = function(nums) {
     let copy = [...nums]
-    for(let i=0; i<nums.length; i++){
-        copy.push(nums[i])
+    for(num of nums){
+        copy.push(num)
     }
     return copy
 };
