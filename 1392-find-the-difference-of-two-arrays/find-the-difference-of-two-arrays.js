@@ -1,15 +1,16 @@
-var findDifference = function(nums1, nums2) {
-    let answer1 = [];
-    let answer2 = [];
-    for(const num of nums1){
-        if(!nums2.includes(num) && !answer1.includes(num)){
-            answer1.push(num);
-        }
+let findDifference  = (nums1, nums2) =>{
+    let set1 = new Set(nums1);
+    let set2 = new Set(nums2);
+
+    let list1 = [];
+    let list2 = [];
+
+    for(const n of set1){
+        if(!set2.has(n)) list1.push(n);
     }
-    for(const num of nums2){
-        if(!nums1.includes(num) && !answer2.includes(num)){
-            answer2.push(num);
-        }
+    for(const n of set2){
+        if(!set1.has(n)) list2.push(n);
     }
-    return [answer1, answer2];
-};
+
+    return [list1, list2]
+}
