@@ -1,12 +1,11 @@
-var numIdenticalPairs = function(nums) {
-    let map1 = new Map();
-    let result = 0;
+function numIdenticalPairs(A) {
+    let ans = 0;
+    const cnt = {};
 
-    for (let num of nums) {
-        result += map1.get(num) || 0;
-
-        map1.set(num, (map1.get(num) || 0) + 1);
+    for (let x of A) {
+        ans += cnt[x] || 0;
+        cnt[x] = (cnt[x] || 0) + 1;
     }
 
-    return result;
-};
+    return ans;
+}
